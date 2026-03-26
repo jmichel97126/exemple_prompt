@@ -1,4 +1,4 @@
-﻿# WaveCare Backend — Copilot Instructions
+﻿# Application Backend — Copilot Instructions
 
 > **Référence complète :** [constitution.md](../.specify/memory/constitution.md) · [ADR-001](../.specify/memory/decisions/ADR-001-archunit-java21.md) · [ADR-002](../.specify/memory/decisions/ADR-002-cross-module-infra-usersync.md) · [Glossaire](../.specify/memory/glossary/glossaire-metier.md)
 
